@@ -23,3 +23,37 @@ Compiler Design Lab programs (Lex and Yacc).
 
 ## Run (Yacc)
     yacc program9.y && cc y.tab.c -o p9 && ./p9
+
+## Lex and YACC Execution Commands
+
+### 1. Lex Program Execution (Ubuntu)
+
+```bash
+flex prg1.l
+gcc lex.yy.c -o prg1 -lfl
+./prg1
+```
+
+### 2. YACC Program Execution (Ubuntu)
+
+```bash
+bison -dy prg9.y
+gcc y.tab.c -o prg9
+./prg9
+```
+
+### 3. Lex + YACC Program Execution (Ubuntu)
+
+```bash
+bison -dy prg9.y
+flex prg9.l
+gcc lex.yy.c y.tab.c -o prg9 -lfl
+./prg9
+```
+
+### 4. Install Required Packages
+
+```bash
+sudo apt update
+sudo apt install flex bison gcc -y
+```
